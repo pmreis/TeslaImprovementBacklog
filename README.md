@@ -33,13 +33,13 @@ Units mentioned in this document will follow the International System of Units a
 - [ ] The "keep" option on climate controls should keep the current settings, not change it to auto.
 - [ ] Vision based sentry mode only activates with human figures nearby (including paintings). This excludes small crashes from other vehicles with a Tesla. Sentry should activate also when other cars drive too close.
 - [X] Tesla App on Android crashes after a few Supercharger selections on the map. **Solved on Tesla App for Android v4.55.5-4193**
-- [ ] Tesla App on iOS keeps the slider on a loop of expansion and retraction after selecting a Supercharger on the map: https://youtube.com/shorts/uzcJ6kH-qio
+- [X] Tesla App on iOS keeps the slider on a loop of expansion and retraction after selecting a Supercharger on the map: https://youtube.com/shorts/uzcJ6kH-qio **Solved on Tesla App 4.62.0**
 - [ ] The voice command to play a specific music when issued in Portuguese, now tries to call someone. This worked flawlessly before 2025.38.X.
 - [ ] Restore the option to disable the Cruise Control activation / deactivation sound.
 - [ ] Bring Grok into MCU2 (Intel Atom).
 - [ ] Use Grok as the basis for Voice Commands, instead of the multiple broken Voice Commands with the software updates from 2025. Alternatively, if Grok is non-financially sustainable for ~9M users, restore the proper working condition of Voice Commands.
-- [X] Low frame rate on the Tesla App's Live Sentry feature. This creates a false perception of vandalism for owners, because any passerby will appear to have paused by the vehicle. Conversly, the App Dashcam player has a proper frame rate when tested, so the issue is not connection quality. **Solved on 22026.32.3**
-- [ ] Restore the browser’s proper zoom level. Since version 2026.26, Chromium’s zoom level has been so high that web pages are rendered as if they were on vertical mobile screens.
+- [X] Low frame rate on the Tesla App's Live Sentry feature. This creates a false perception of vandalism for owners, because any passerby will appear to have paused by the vehicle. Conversly, the App Dashcam player has a proper frame rate when tested, so the issue is not connection quality. **Solved on 2026.32.3**
+- [X] Restore the browser’s proper zoom level. Since version 2026.26, Chromium’s zoom level has been so high that web pages are rendered as if they were on vertical mobile screens. **Solved on 2026.44**
 
 # Notes
 
