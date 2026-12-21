@@ -6,17 +6,17 @@ Units mentioned in this document will follow the International System of Units a
 ## Backlog
 
 - [ ] Restore USB playback after sleep state if USB was the selected audio source before sleeping.
-- [ ] Perform audio search on USB besides Spotify. If Premium is not enabled and USB contains music, search should focus primarily on USB.
+- [ ] Perform audio search on USB besides online sources like Spotify and Tidal. If Premium is not enabled and USB contains music, search should focus primarily on USB.
 - [ ] When playing from USB, touching the music card should select the current track on the respective folder of the USB device.
-- [ ] Implement gapless playback for USB audio [[1]](#note-1).
+- [ ] Implement gapless playback for USB audio and Spotify [[1]](#note-1).
 - [ ] Make speed-sensitive volume a configurable option again, or turn it off by default.
 - [ ] Some vehicles don't have the option to select the temperature for activating Cabin Overheat Protection [[2]](#note-2).
 - [ ] Navigation should zoom-in in places with lots of intersections and if the suggested path requires a turn on any of those intersections. Zoom level (or map scale) should be enough to make every intersection distinguishable on the screen. What is "a lot of intersections"? Let's assume any 10 meter stretch of road with more than one intersection [[3]](#note-3).
-- [ ] Multi-language recognition on voice commands [[4]](#note-4).
+- [X] Multi-language recognition on voice commands [[4]](#note-4). **Solved on 2026.44.25**
 - [ ] Reduce phantom braking in particular cases [[5]](#note-5).
 - [ ] Fix wipers turning on for no apparent reason. Seems to be caused by sunlight coming through tree foliage and hitting the windscreen.
-- [ ] Make Enhanced Autopilot and Full Self-Driving available as subscriptions in Europe.
-- [ ] Support for voice commands should be equal on all supported languages [[6]](#note-6).
+- [X] Make Enhanced Autopilot and Full Self-Driving available as subscriptions in Europe.
+- [X] Support for voice commands should be equal on all supported languages [[6]](#note-6). **Solved on 2026.44.25**
 - [ ] Switch off the interior lights (both dome and ambient lights) if the car is locked, no one is sitting on the inside and dog/camp mode is inactive.
 - [X] Add fold/unfold mirrors to the shortcut list of the left scroll wheel. **Added on 2024.38.25**
 - [ ] Fix navigation ignoring certain roads [[7]](#note-7).
@@ -29,14 +29,14 @@ Units mentioned in this document will follow the International System of Units a
 - [ ] Restore the minimum parking distance of 30 cm for the Model 3 with back ultrasonic sensors (USS). This was set to 40 cm after update 2024.14.6.
 - [X] Solve Tesla App rendering issues introduced since early April release: https://www.youtube.com/shorts/RHsV7483uVQ. **This seemed to be related with iOS and was solved with iOS 18 upgrade**
 - [X] Remove the "Bluetooth on" requirement on Android to see saved sentry videos. **Solved on Tesla App for Android v4.55.5-4193**
-- [ ] Make calendar scroll faster on Intel processors.
+- [X] Make calendar scroll faster on Intel processors. **Solved on 2026.44.25**
 - [ ] The "keep" option on climate controls should keep the current settings, not change it to auto.
 - [ ] Vision based sentry mode only activates with human figures nearby (including paintings). This excludes small crashes from other vehicles with a Tesla. Sentry should activate also when other cars drive too close.
 - [X] Tesla App on Android crashes after a few Supercharger selections on the map. **Solved on Tesla App for Android v4.55.5-4193**
 - [X] Tesla App on iOS keeps the slider on a loop of expansion and retraction after selecting a Supercharger on the map: https://youtube.com/shorts/uzcJ6kH-qio **Solved on Tesla App 4.62.0**
-- [ ] The voice command to play a specific music when issued in Portuguese, now tries to call someone. This worked flawlessly before 2025.38.X.
+- [X] The voice command to play a specific music when issued in Portuguese, now tries to call someone. This worked flawlessly before 2025.38.X. **Solved on 2026.44.25**
 - [ ] Restore the option to disable the Cruise Control activation / deactivation sound.
-- [ ] Bring Grok into MCU2 (Intel Atom).
+- [X] Bring Grok into MCU2 (Intel Atom).
 - [X] Use Grok as the basis for Voice Commands, instead of the multiple broken Voice Commands with the software updates from 2025. Alternatively, if Grok is non-financially sustainable for ~9M users, restore the proper working condition of Voice Commands. **Solved on 2026.44.25**
 - [X] Low frame rate on the Tesla App's Live Sentry feature. This creates a false perception of vandalism for owners, because any passerby will appear to have paused by the vehicle. Conversly, the App Dashcam player has a proper frame rate when tested, so the issue is not connection quality. **Solved on 2026.32.3**
 - [X] Restore the browser’s proper zoom level. Since version 2026.26, Chromium’s zoom level has been so high that web pages are rendered as if they were on vertical mobile screens. **Solved on 2026.44**
