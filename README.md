@@ -36,10 +36,14 @@ Units mentioned in this document will follow the International System of Units a
 - [X] Tesla App on iOS keeps the slider on a loop of expansion and retraction after selecting a Supercharger on the map: https://youtube.com/shorts/uzcJ6kH-qio **Solved on Tesla App 4.62.0**
 - [X] The voice command to play a specific music when issued in Portuguese, now tries to call someone. This worked flawlessly before 2025.38.X. **Solved on 2026.44.25**
 - [ ] Restore the option to disable the Cruise Control activation / deactivation sound.
-- [X] Bring Grok into MCU2 (Intel Atom).
+- [X] Bring Grok into MCU2 (Intel Atom). **Solved on 2026.44.25**
 - [X] Use Grok as the basis for Voice Commands, instead of the multiple broken Voice Commands with the software updates from 2025. Alternatively, if Grok is non-financially sustainable for ~9M users, restore the proper working condition of Voice Commands. **Solved on 2026.44.25**
-- [X] Low frame rate on the Tesla App's Live Sentry feature. This creates a false perception of vandalism for owners, because any passerby will appear to have paused by the vehicle. Conversly, the App Dashcam player has a proper frame rate when tested, so the issue is not connection quality. **Solved on 2026.32.3**
+- [X] Low frame rate on the Tesla App's Live Sentry feature. This creates a false perception of vandalism for owners, because any passerby will appear to have paused by the vehicle. Conversely, the App Dashcam player has a proper frame rate when tested, so the issue is not connection quality. **Solved on 2026.32.3**
 - [X] Restore the browser’s proper zoom level. Since version 2026.26, Chromium’s zoom level has been so high that web pages are rendered as if they were on vertical mobile screens. **Solved on 2026.44**
+- [ ] Add Grok support for controlling the heating on the back seats.
+- [ ] Add Grok support for controlling the fog lights.
+- [ ] Shorter replies from Grok after prompting a navigation command.
+
 
 # Notes
 
@@ -62,7 +66,7 @@ This also happens with Google Maps, by the way!
 
 - Interpretation failing (Ligar para Elon Musk): https://youtube.com/shorts/TKKCOxPPl0A
 - Interpretation failing (Navigate to Ericeira): https://youtube.com/shorts/3dkkxvKyq8I
-- Working correcly (Navegar para Ericeira): https://www.youtube.com/shorts/4RrTzKC0dNc
+- Working correctly (Navegar para Ericeira): https://www.youtube.com/shorts/4RrTzKC0dNc
 
 ## Note 5
 Phantom braking seems to be related to quickly passing from a bright area to a dark area. This is always the case with in this place: https://goo.gl/maps/UntGW1vgpS67g95L9 (Google Street View), https://goo.gl/maps/YtuBvAwzYKCu4791A (Pin / Placemark), or simply the coordinates 38.75756188349858, -9.171885145989462.
